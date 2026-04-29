@@ -33,8 +33,8 @@ class Conta {
         }
     }
 
-    public function imprimir(){
-        echo "<br>";
+    public function extrato(){
+        echo "<h2>Extrato da conta</h2>";
         echo "Nome: " . $this->nome . "<br>";
         echo "Saldo atual: R$ " . $this->saldo . "<br>";
     }
@@ -45,9 +45,9 @@ $conta = new Conta("Midas", 1000);
 
 $conta->depositar(500);
 $conta->sacar(200);
-$conta->imprimir();
+$conta->extrato();
 $conta->sacar(2000); 
 $conta->sacar(250);
-$conta->imprimir();
+$conta->extrato();
 
 ?>
